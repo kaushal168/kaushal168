@@ -19,8 +19,8 @@
   <a href="mailto:kaushalbaid16@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://instagram.com/kaushal168">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://kaushalbaid.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://leetcode.com/u/kaushalbaid16/">
     <img src="https://img.shields.io/badge/LeetCode-2000+-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
@@ -31,7 +31,7 @@
 
 ### 🧑‍💻 About Me
 
-- *"An aspiring hedonist drunk on the deadly cocktail of perfectionism and procrastination."* <img src="./assets/wave.gif" width="20px" alt="Wave" />
+- *"An aspiring hedonist chasing the sweet spot between perfectionism and pragmatism."* <img src="./assets/wave.gif" width="20px" alt="Wave" />
 - **Current Focus:** Architecting context-aware AI systems, multi-agent workflows, and event-driven microservices. Currently engineering solutions at **Wells Fargo**.
 - **Stack Agnostic:** Moving fluently between ecosystems—crafting LLM orchestrations and complex **Prompt Engineering** pipelines in Python, while scaling high-throughput asynchronous streams with Java, Spring Boot, and **Apache Kafka**.
 - **Background:** B.Tech in CSE from NIT Durgapur.
